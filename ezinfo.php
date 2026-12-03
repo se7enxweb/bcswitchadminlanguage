@@ -14,6 +14,7 @@ class bcswitchadminlanguageInfo
         return array(
             'Name' => "<a href='http://github.com/brookinsconsulting/bcswitchadminlanguage'>BC Switch Admin Language</a>",
             'Version' => "0.1.0",
+            'Official status' => "Approved",
             'Copyright' => "Copyright (C) 1999 - 2016 <a href='http://brookinsconsulting.com'>Brookins Consulting</a>",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"
