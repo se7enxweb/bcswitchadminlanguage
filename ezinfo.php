@@ -13,7 +13,7 @@ class bcswitchadminlanguageInfo
     {
         return array(
             'Name' => "<a href='http://github.com/brookinsconsulting/bcswitchadminlanguage'>BC Switch Admin Language</a>",
-            'Version' => "0.1.0",
+            'Version' => "0.1.1",
             'Official status' => "Approved",
             'Copyright' => "Copyright (C) 1999 - 2016 <a href='http://brookinsconsulting.com'>Brookins Consulting</a>",
             'Author' => "Brookins Consulting",

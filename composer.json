@@ -1,6 +1,6 @@
 {
-    "name": "brookinsconsulting/bcswitchadminlanguage",
-    "description": "eZ Publish Legacy kernel override class extension which provides a stable and flexible solution which allows the user to change the language of the current siteaccess on the fly. Provides for greater multilingual editor access!",
+    "name": "se7enxweb/bcswitchadminlanguage",
+    "description": "Lets Exponential administrators switch the language of the administration interface on the fly.",
     "type": "exponential-extension",
     "keywords": [ "eZ Publish", "language", "switch", "siteaccesss", "locale", "kernel override", "locale based caching" ],
     "homepage": "https://github.com/brookinsconsulting/bcswitchadminlanguage",
